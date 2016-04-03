@@ -10,3 +10,5 @@ Welcome to the Vamaship-Test wiki!
 7) run php artisan db:seed
 8) run php artisan otimize
 9) run php artisan serve --port=8888 --host=localhost
+
+LogIn :- test@vamaship.com and Password:- 123456
